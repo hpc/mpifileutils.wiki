@@ -1,0 +1,12 @@
+* [libcircle](https://github.com/hpc/libcircle) + {[dcp](https://github.com/hpc/dcp), [dftw](https://github.com/hpc/libdftw), [dgrep](https://github.com/hpc/dgrep), [mpiwalk](https://github.com/hpc/purger)}
+  * distributed queue and gossip-type load balancing to implement parallel
+copy, file walk, and grep
+* [pftool](https://github.com/pftool)
+  * implements parallel list, copy, and compare using master/worker
+  * optimizations for PLFS files
+* [robinhood](http://sourceforge.net/apps/trac/robinhood)
+  * caches file system metadata in MySQL database so fast queries can
+replace some directory walks
+  * specialized for Lustre
+  * not parallel but utility we may integrate with
+  * could use better parallel tools for initial scan and processing of file lists 
