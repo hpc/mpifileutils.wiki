@@ -1,4 +1,4 @@
-* [libcircle](https://github.com/hpc/libcircle) + {[dcp](https://github.com/hpc/dcp), [dftw](https://github.com/hpc/libdftw), [dgrep](https://github.com/hpc/dgrep), [mpiwalk](https://github.com/hpc/purger)}
+* [libcircle](https://github.com/hpc/libcircle) + {[dcp](https://github.com/hpc/dcp), [dftw](https://github.com/hpc/libdftw), [dgrep](https://github.com/hpc/dgrep), [purger](https://github.com/hpc/purger), mpiwalk}
   * distributed queue and gossip-type load balancing to implement parallel
 copy, file walk, and grep
 * [pftool](https://github.com/pftool)
