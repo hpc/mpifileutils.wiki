@@ -5,9 +5,8 @@ copy, file walk, and grep
   * implements parallel list, copy, and compare using master/worker
   * optimizations for PLFS files
 * [robinhood](http://sourceforge.net/apps/trac/robinhood)
-  * caches file system metadata in MySQL database so fast queries can
-replace some directory walks
+  * caches file system metadata in MySQL database so fast queries can replace some directory walks
   * specialized for Lustre
   * not parallel but utility we may integrate with
   * could use better parallel tools for initial scan and processing of file lists
-[xCAT](http://xcat.sourceforge.net) parallel tools for cloud system management
+* [xCAT](http://xcat.sourceforge.net) parallel tools for cloud system management
