@@ -17,6 +17,7 @@ Tools:
  * list
  * find
  * copy
+ * rsync
  * remove
  * tar/zip
  * grep
