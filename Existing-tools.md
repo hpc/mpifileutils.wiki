@@ -9,4 +9,5 @@ copy, file walk, and grep
   * specialized for Lustre
   * not parallel but utility we may integrate with
   * could use better parallel tools for initial scan and processing of file lists
-* [xCAT](http://xcat.sourceforge.net) parallel tools for cloud system management
+* [xCAT](http://xcat.sourceforge.net)
+  * parallel tools for cloud system management
