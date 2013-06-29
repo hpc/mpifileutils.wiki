@@ -2,6 +2,8 @@
   * Lustre-aware versions of GNU coreutils
   * multi-thread and multi-node
   * [LUG11 talk](http://www.opensfs.org/wp-content/uploads/2011/11/lug12.pptx)
+  * [Transparent Optimization of Parallel File System I/O via Standard System Tool Enhancement.](http://people.nas.nasa.gov/~kolano/papers/lisa10.pdf) May 2013
+  * [ High Performance Multi-Node File Copies and Checksums for Clustered File Systems. ](http://people.nas.nasa.gov/~kolano/papers/lisa10.pdf) Nov 2010
 * [libcircle](https://github.com/hpc/libcircle) + {[dcp](https://github.com/hpc/dcp), [dftw](https://github.com/hpc/libdftw), [dgrep](https://github.com/hpc/dgrep), [purger](https://github.com/hpc/purger), mpiwalk}
   * distributed queue and gossip-type load balancing to implement parallel
 copy, file walk, and grep
