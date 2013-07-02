@@ -1,10 +1,10 @@
-Features:
+#### Features:
  * long running jobs: report progress to user, continue where left off after interruption (checkpoint/restart) and provide common method to halt job
  * invoke standard linux tools where possible, e.g., grep
  * parallel techniques: master/worker, distributed queue, distributed task graph
  * define common file formats for input / output between tools
 
-Components:
+#### Components:
  * posix i/o wrappers to retry on non-fatal errors (e.g., EINTR)
  * component to manipulate paths (e.g., basename, dirname, transform /a/b/../c// into /a/c)
  * abstraction for file meta data (stat data) to access fields and transfer between procs
@@ -13,7 +13,7 @@ Components:
  * parallel directory walk
  * parallel pipe from one tool to another
 
-Tools:
+#### Tools:
  * list
  * find
  * copy
@@ -22,3 +22,14 @@ Tools:
  * tar/zip
  * grep
  * compare
+
+#### Initial file systems to integrate with
+* Lustre
+* Panasas
+* GPFS
+* NFS
+
+#### Initial middle-ware to integrate with
+* PLFS
+* SCR
+* ADIOS 
