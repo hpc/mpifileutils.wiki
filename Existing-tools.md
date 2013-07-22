@@ -4,6 +4,14 @@
   * [LUG11 talk](http://www.opensfs.org/wp-content/uploads/2011/11/lug12.pptx)
   * [Transparent Optimization of Parallel File System I/O via Standard System Tool Enhancement.](http://people.nas.nasa.gov/~kolano/papers/hpdic13.pdf) May 2013
   * [ High Performance Multi-Node File Copies and Checksums for Clustered File Systems. ](http://people.nas.nasa.gov/~kolano/papers/lisa10.pdf) Nov 2010
+* SPDCP and PLTAR - MPI parallel copy and tar commands
+  * [page 14 in slides](http://wiki.lustre.org/images/d/d5/Gshipman_LUG_2010.pdf)
+  * [spdcp](https://www.olcf.ornl.gov/center-projects/lustre-user-toolkit/) broken links
+  * [A first look at scalable I/O in Linux commands](http://www.linuxclustersinstitute.org/conferences/archive/2008/PDF/Matney_98271.pdf) 2008
+* e2scan
+* ne2scan, fsfind
+  * [Nick Cardo] (http://www.nersc.gov/about/nersc-staff/computational-systems-group/nick-cardo/)
+  * [Monitoring Tools for Large Scale Systems](https://cug.org/5-publications/proceedings_attendee_lists/CUG10CD/pages/1-program/final_program/CUG10_Proceedings/pages/authors/06-10Tuesday/8C-Shipman-paper.pdf) 2010
 * [libcircle](https://github.com/hpc/libcircle) + {[dcp](https://github.com/hpc/dcp), [dftw](https://github.com/hpc/libdftw), [dgrep](https://github.com/hpc/dgrep), [purger](https://github.com/hpc/purger), mpiwalk}
   * distributed queue and gossip-type load balancing to implement parallel
 copy, file walk, and grep
