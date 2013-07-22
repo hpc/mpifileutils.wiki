@@ -9,7 +9,7 @@
   * [page 14 in slides](http://wiki.lustre.org/images/d/d5/Gshipman_LUG_2010.pdf)
   * [spdcp](https://www.olcf.ornl.gov/center-projects/lustre-user-toolkit/) broken links
   * [A first look at scalable I/O in Linux commands](http://www.linuxclustersinstitute.org/conferences/archive/2008/PDF/Matney_98271.pdf) 2008
-* e2scan
+* [e2scan](http://wiki.lustre.org/manual/LustreManual20_HTML/SystemConfigurationUtilities_HTML.html)
 * ne2scan, fsfind
   * [Nick Cardo] (http://www.nersc.gov/about/nersc-staff/computational-systems-group/nick-cardo/)
   * [Monitoring Tools for Large Scale Systems](https://cug.org/5-publications/proceedings_attendee_lists/CUG10CD/pages/1-program/final_program/CUG10_Proceedings/pages/authors/06-10Tuesday/8C-Shipman-paper.pdf) 2010
