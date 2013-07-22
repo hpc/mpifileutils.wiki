@@ -18,7 +18,7 @@
 copy, file walk, and grep
 * [pftool](https://github.com/pftool)
   * implements parallel list, copy, and compare using master/worker
-  * optimizations for PLFS files
+  * optimizations for [PLFS](http://sourceforge.net/projects/plfs/) files
 * [robinhood](http://sourceforge.net/apps/trac/robinhood)
   * caches file system metadata in MySQL database so fast queries can replace some directory walks
   * specialized for Lustre
