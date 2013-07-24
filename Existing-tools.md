@@ -13,7 +13,8 @@
 * ne2scan, fsfind
   * [Nick Cardo] (http://www.nersc.gov/about/nersc-staff/computational-systems-group/nick-cardo/)
   * [Reaping the Benefits of MetaData](http://wiki.lustre.org/images/d/df/Cardo_LUG2010.pdf) LUG'10.
-  * [Monitoring Tools for Large Scale Systems](https://cug.org/5-publications/proceedings_attendee_lists/CUG10CD/pages/1-program/final_program/CUG10_Proceedings/pages/authors/06-10Tuesday/8C-Shipman-paper.pdf) 2010
+  * [Monitoring Tools for Large Scale Systems](https://cug.org/5-publications/proceedings_attendee_lists/CUG10CD/pages/1-program/final_program/CUG10_Proceedings/pages/authors/06-10Tuesday/8C-Shipman-paper.pdf) Galen Shipman 2010
+  * [Improving Management of Large Lustre File Systems](http://www.opensfs.org/wp-content/uploads/2012/12/500-530_David_Dillow_LUG2011-Tools.pdf) David Dillow LUG'11
 * [libcircle](https://github.com/hpc/libcircle) + {[dcp](https://github.com/hpc/dcp), [dftw](https://github.com/hpc/libdftw), [dgrep](https://github.com/hpc/dgrep), [purger](https://github.com/hpc/purger), mpiwalk}
   * distributed queue and gossip-type load balancing to implement parallel
 copy, file walk, and grep
