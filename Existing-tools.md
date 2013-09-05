@@ -18,6 +18,7 @@
 * [libcircle](https://github.com/hpc/libcircle) + {[dcp](https://github.com/hpc/dcp), [dftw](https://github.com/hpc/libdftw), [dgrep](https://github.com/hpc/dgrep), [purger](https://github.com/hpc/purger), mpiwalk}
   * distributed queue and gossip-type load balancing to implement parallel
 copy, file walk, and grep
+* [Asynchronous Dynamic Load Balancing](https://cs.mtsu.edu/~rbutler/adlb)
 * [pftool](https://github.com/pftool)
   * implements parallel list, copy, and compare using master/worker
   * optimizations for [PLFS](http://sourceforge.net/projects/plfs/) files
