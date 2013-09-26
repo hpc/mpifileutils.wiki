@@ -32,4 +32,10 @@
 #### Initial middle-ware to integrate with
 * PLFS
 * SCR
-* ADIOS 
+* ADIOS
+
+#### Tips
+Reading through the tar code today to see how it handles xattrs and came across this as an answer to the sub-second timestamps...
+tar uses functions like get_stat_atime() defined in stat-time.h to fetch the timestamp from a stat structure:
+http://www.gnu.org/software/gnulib/coverage/gllib/stat-time.h.gcov.frameset.html
+Then it uses utimensat() to set the timestamps.
