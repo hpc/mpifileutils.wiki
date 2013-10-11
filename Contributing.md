@@ -1,10 +1,13 @@
-Mail List
+# Mail List
 
 Argonne
  * Dries Kimpe
 
 Auburn University
  * Weikuan Yu
+
+AWE
+ * Mark Roberts
 
 CEA
  * Aurélien Degrémont
@@ -29,11 +32,16 @@ Los Alamos
  * Aaron Torres
 
 NetApp
- * Stan Skelton 
+ * Stan Skelton
 
 Oak Ridge
  * Yizheng Jiao
  * Feiyi Wang
  * David Dillow
+ * Doug Fuller
+ * Todd (Tag) Groff
  * Sarp Oral
  * Sudharshan Vazhkudai
+
+Dresden University Germany
+ * Michael Kluge
