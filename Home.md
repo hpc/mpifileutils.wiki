@@ -17,17 +17,17 @@ projects under github.com/hpc organization
 [lwgrp](https://github.com/hpc/lwgrp): light-weight group library
 - implements collectives using light-weight representations of MPI communicators
 
-dtcmp: datatype comparison library
+[dtcmp](https://github.com/hpc/dtcmp): datatype comparison library
 - implements parallel sort algorithms
 - uses: lwgrp
 
-libcircle: load balancing library
+[libcircle](https://github.com/hpc/libcircle): load balancing library
 
-dcp: original parallel copy tool
+[dcp](https://github.com/hpc/dcp): original parallel copy tool
 - uses: libcircle
 - now includes a "bayer" branch that uses libbayer
 
-bayer: parallel file system tools
+[bayer](https://github.com/hpc/bayer): parallel file system tools
 - libbayer: common library available to all tools
   * uses: libcircle, dtcmp, lwgrp
 - tools (so far):
