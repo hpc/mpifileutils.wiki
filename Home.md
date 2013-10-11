@@ -14,7 +14,7 @@ The libbayer library is where we can share common code between tools, e.g., "rel
 -------------------------------------
 projects under github.com/hpc organization
 -------------------------------------
-[lwgrp](github.com/hpc/lwgrp): light-weight group library
+[lwgrp](https://github.com/hpc/lwgrp): light-weight group library
 - implements collectives using light-weight representations of MPI communicators
 
 dtcmp: datatype comparison library
