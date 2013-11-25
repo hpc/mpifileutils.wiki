@@ -9,6 +9,9 @@
   * [page 14 in slides](http://wiki.lustre.org/images/d/d5/Gshipman_LUG_2010.pdf)
   * [spdcp](https://www.olcf.ornl.gov/center-projects/lustre-user-toolkit/) broken links
   * [A first look at scalable I/O in Linux commands](http://www.linuxclustersinstitute.org/conferences/archive/2008/PDF/Matney_98271.pdf) 2008
+* [fsmr](https://github.com/jabrcx/fsmr)
+  * fsmr is for running a mapreduce algorithm where the inputs are every entity in a filesystem hierarchy.  It is a combination of two excellent pieces of software -- libcircle/libdftw (for the map) and libmrmpi (for the reduce).  It is a distributed algorithm using MPI and intended to run on 
+clusters with storage that scales well under such applications.
 * [e2scan](http://wiki.lustre.org/manual/LustreManual20_HTML/SystemConfigurationUtilities_HTML.html)
 * ne2scan, fsfind
   * [Nick Cardo] (http://www.nersc.gov/about/nersc-staff/computational-systems-group/nick-cardo/)
