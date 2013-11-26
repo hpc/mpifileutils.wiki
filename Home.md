@@ -10,6 +10,7 @@ The libbayer library is where we can share common code between tools, e.g., "rel
 * [Use Cases](wiki/Use-Cases)
 * [Existing Tools](wiki/Existing-Tools)
 * [Design](wiki/Design)
+* [TODO](wiki/TODO)
 
 -------------------------------------
 projects under github.com/hpc organization
