@@ -1,6 +1,6 @@
 What's needed for first open source release?
 * set target date
-* identify initial tools for release
+* identify initial tools for release (tentative list follows)
   - dcp
   - dcmp
   - dfind
