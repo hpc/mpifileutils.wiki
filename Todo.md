@@ -1,6 +1,11 @@
 What's needed for first open source release?
 * set target date
 * identify initial tools for release
+** dcp
+** dcmp
+** dfind
+** drm
+** dwalk
 * determine what to name the set of tools ("bayer" or something else)
 * identify license we want to use
 * establish copyrights
