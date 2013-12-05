@@ -1,6 +1,7 @@
 What's needed for first open source release?
 * set target date
 * identify initial tools for release
+* determine what to name the set of tools ("bayer" or something else)
 * identify license we want to use
 * establish copyrights
   - I know LLNL has a notice I have to post.
