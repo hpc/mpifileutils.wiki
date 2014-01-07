@@ -29,7 +29,6 @@ Los Alamos
  * Jon Bringhurst
  * Ronald Croonenberg
  * Dave Sherrill
- * Aaron Torres
 
 NetApp
  * Stan Skelton
