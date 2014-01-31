@@ -1,12 +1,10 @@
-* [mutil](http://people.nas.nasa.gov/~kolano/projects/mutil.html)
+* [mutil](http://people.nas.nasa.gov/~kolano/projects/mutil.html), [shift](http://people.nas.nasa.gov/~kolano/projects/shift.html)
   * [Paul Kolano](http://people.nas.nasa.gov/~kolano/)
   * Lustre-aware versions of GNU coreutils
   * multi-thread and multi-node
   * [LUG11 talk](http://www.opensfs.org/wp-content/uploads/2011/11/lug12.pptx)
   * [Transparent Optimization of Parallel File System I/O via Standard System Tool Enhancement.](http://people.nas.nasa.gov/~kolano/papers/hpdic13.pdf) May 2013
   * [High Performance Multi-Node File Copies and Checksums for Clustered File Systems. ](http://people.nas.nasa.gov/~kolano/papers/lisa10.pdf) Nov 2010
-* [shift](http://people.nas.nasa.gov/~kolano/projects/shift.html)
-  * [Paul Kolano](http://people.nas.nasa.gov/~kolano/)
   * [Advanced Features of the Shift Automated File Transfer Tool](http://www.nas.nasa.gov/hecc/assets/pdf/training/Advanced_Features_of_the_Shift_Automated_File_Transfer_Tool.pdf)
   * [High Performance Reliable File Transfers Using Automatic Many-to-Many Parallelization](http://people.nas.nasa.gov/~kolano/papers/resilience12.pdf) Aug 2012
 * SPDCP and PLTAR - MPI parallel copy and tar commands
