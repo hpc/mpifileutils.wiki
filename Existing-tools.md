@@ -5,14 +5,15 @@
   * [LUG11 talk](http://www.opensfs.org/wp-content/uploads/2011/11/lug12.pptx)
   * [Transparent Optimization of Parallel File System I/O via Standard System Tool Enhancement.](http://people.nas.nasa.gov/~kolano/papers/hpdic13.pdf) May 2013
   * [High Performance Multi-Node File Copies and Checksums for Clustered File Systems. ](http://people.nas.nasa.gov/~kolano/papers/lisa10.pdf) Nov 2010
+* [shift](http://people.nas.nasa.gov/~kolano/projects/shift.html)
+  * [Paul Kolano](http://people.nas.nasa.gov/~kolano/)
+  * [Advanced Features of the Shift Automated File Transfer Tool](http://www.nas.nasa.gov/hecc/assets/pdf/training/Advanced_Features_of_the_Shift_Automated_File_Transfer_Tool.pdf)
+  * [High Performance Reliable File Transfers Using Automatic Many-to-Many Parallelization]
 * SPDCP and PLTAR - MPI parallel copy and tar commands
   * [page 14 in slides](http://wiki.lustre.org/images/d/d5/Gshipman_LUG_2010.pdf)
   * [spdcp](https://www.olcf.ornl.gov/center-projects/lustre-user-toolkit/) broken links
   * [A first look at scalable I/O in Linux commands](http://www.linuxclustersinstitute.org/conferences/archive/2008/PDF/Matney_98271.pdf) 2008
-* [shift](http://people.nas.nasa.gov/~kolano/projects/shift.html)
-  * [Paul Kolano](http://people.nas.nasa.gov/~kolano/)
-  * [Advanced Features of the Shift Automated File Transfer Tool](http://www.nas.nasa.gov/hecc/assets/pdf/training/Advanced_Features_of_the_Shift_Automated_File_Transfer_Tool.pdf)
-  * [High Performance Reliable File Transfers Using Automatic Many-to-Many Parallelization](http://people.nas.nasa.gov/~kolano/papers/resilience12.pdf) Aug 2012
+(http://people.nas.nasa.gov/~kolano/papers/resilience12.pdf) Aug 2012
 * [fsmr](https://github.com/jabrcx/fsmr)
   * fsmr is for running a mapreduce algorithm where the inputs are every entity in a filesystem hierarchy.  It is a combination of two excellent pieces of software -- libcircle/libdftw (for the map) and libmrmpi (for the reduce).  It is a distributed algorithm using MPI and intended to run on 
 clusters with storage that scales well under such applications.
