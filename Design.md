@@ -1,4 +1,4 @@
-#### Features:
+#### Desired Features:
  * long running jobs: report progress to user, continue where left off after interruption (checkpoint/restart) and provide common method to halt job
  * invoke standard linux tools where possible, e.g., grep
  * parallel techniques: master/worker, distributed queue, distributed task graph
