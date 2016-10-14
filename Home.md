@@ -1,41 +1,12 @@
-Bayer is the (temporary) project name for a suite of parallel file copy tools.
+mpiFileUtils is a suite of MPI-based tools to manage large datasets, which may vary from large directory trees to large files.  High-performance computing users often generate large datasets with parallel applications that run with many processes (in some cases millions).  However those users are then stuck with single-process tools like cp and rm to manage their datasets.  This suite provides MPI-based tools to handle typical jobs like copy, remove, and compare for such datasets, providing speedups of up to 20-30x.
 
-The github.com/hpc URL is a github "organization", which is a grouping of related projects, one of which is bayer.  We created the bayer project just for this collaboration.  Most of the projects under the hpc oranization are open, so that anyone can access them, but we created bayer to be private until we release it.  The github.com/hpc/bayer URL is the main page for the bayer project.
-
-The dcp code lives outside of bayer as its own github/hpc project, because dcp existed before we started the bayer effort.  That's the same story with libcircle, dtcmp, and lwgrp -- all of those are components that we're using within bayer but they existed before we started our collaboration.
-
-The libbayer library is where we can share common code between tools, e.g., "reliable" POSIX IO calls, memory allocation routines, certain canned uses of libcircle, and the like.  Whenever there is a routine that more than one tool can use, let's keep that routine in libbayer.
+The suite is built around a common library currently called "bayer".
 
 * [Contributing](wiki/Contributing)
 * [Use Cases](wiki/Use-Cases)
 * [Existing Tools](wiki/Existing-Tools)
 * [Design](wiki/Design)
 * [TODO](wiki/TODO)
-
--------------------------------------
-projects under github.com/hpc organization
--------------------------------------
-[lwgrp](https://github.com/hpc/lwgrp): light-weight group library
-- implements collectives using light-weight representations of MPI communicators
-
-[dtcmp](https://github.com/hpc/dtcmp): datatype comparison library
-- implements parallel sort algorithms
-- uses: lwgrp
-
-[libcircle](https://github.com/hpc/libcircle): load balancing library
-
-[dcp](https://github.com/hpc/dcp): original parallel copy tool
-- uses: libcircle
-- now includes a "bayer" branch that uses libbayer
-
-[bayer](https://github.com/hpc/bayer): parallel file system tools
-- libbayer: common library available to all tools
-  * uses: libcircle, dtcmp, lwgrp
-- tools (so far):
-  * dwalk - parallel list
-  * drm - parallel remove
-  * dtar - parallel tar
-- buildme scripts: commands to build libbayer and the tools (including dcp)
 
 -------------------------------------
 Overview of libbayer library
