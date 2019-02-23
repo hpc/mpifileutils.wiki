@@ -2,11 +2,6 @@ mpiFileUtils is a suite of MPI-based tools to manage large datasets, which may v
 
 The suite is built around a common library currently called "bayer".
 
-* [Use Cases](wiki/Use-Cases)
-* [Related Work](wiki/Related-work)
-* [Design](wiki/Design)
-* [TODO](wiki/TODO)
-
 -------------------------------------
 Overview of libbayer library
 -------------------------------------
