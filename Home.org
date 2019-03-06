@@ -9,3 +9,11 @@ This space is for developer documentation and notes.
 
 ** Developer Documentation 
 
+*** Current practices:
+- ~PRACTICES.md~ /documentation coming soon/
+- [[https://github.com/hpc/mpifileutils/blob/master/.github/CONTRIBUTING.md][CONTRIBUTING.md]]
+
+*** Related Resources:
+- Originally libmfu was called [[../Bayer][Bayer]]
+- [[../Design][Initial design document]]
+- mpifileutils and bayer [[../Related-work][published work]]
