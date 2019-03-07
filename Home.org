@@ -1,5 +1,6 @@
 Welcome to the mpifileutils wiki!
 This space is for developer documentation and notes.
+Documentation for users, such as man pages, libmfu API documentation, and tool user stories should be made public via the [[https://github.com/hpc/mpifileutils/tree/master/doc][docs source code]].
 
 ** External User Documentation
 
