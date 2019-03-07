@@ -3,7 +3,7 @@ There are a number of steps to creating a new release. Including updating the do
 ** Release Process
 
 1. Verify the experimental status of all tools.
-   Any tool which should be moved out of experimental status can follow the [[../Experimental-Tools][Experimental Tools]] release process.
+   Any tool which should be moved out of experimental status can follow the [[Experimental-Tools][Experimental Tools]] release process.
 2. Update the documentation
    1. The version number must be updated in ~doc/src/conf.py~ and ~mpifileutils.spec~.
    2. The man pages must be regenerated, moved to ~man/~, and committed back to the repo.
