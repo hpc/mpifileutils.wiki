@@ -13,9 +13,9 @@ Documentation for users, such as man pages, libmfu API documentation, and tool u
 *** Current practices:
 - ~PRACTICES.md~ /documentation coming soon/
 - [[https://github.com/hpc/mpifileutils/blob/master/.github/CONTRIBUTING.md][CONTRIBUTING.md]]
-- [[../Release-Process][Release process]]
+- [[Release-Process][Release process]]
 
 *** Related Resources:
-- Originally libmfu was called [[../Bayer][Bayer]]
-- [[../Design][Initial design document]]
-- mpifileutils and bayer [[../Related-work][published work]]
+- Originally libmfu was called [[Bayer][Bayer]]
+- [[Design][Initial design document]]
+- mpifileutils and bayer [[Related-work][published work]]
