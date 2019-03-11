@@ -1,3 +1,1 @@
-* dsync
-
 /distributed rsync/

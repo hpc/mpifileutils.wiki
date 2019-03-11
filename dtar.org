@@ -1,3 +1,1 @@
-* dtar
-
 /distributed archive/

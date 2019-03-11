@@ -1,3 +1,1 @@
-* ddup
-
 /distributed duplicate reporting/

@@ -1,3 +1,1 @@
-* dparallel
-
 /distributed parallel something/

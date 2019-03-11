@@ -1,3 +1,1 @@
-* dfilemaker
-
 /distributed file maker/
