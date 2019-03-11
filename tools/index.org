@@ -1,0 +1,33 @@
+* mpiFileUtils Tools
+
+This page captures the current state of each of the mpiFileUtils tools.
+Each tool links to its own page, which is intended to capture some of the history of its development.
+
+| Tool        | Current Status |
+|-------------+----------------|
+| [[dbcast][dbcast]]      | released       |
+| [[dbz2][dbz2]]        | released 0.9.1 |
+| [[dchmod][dchmod]]      | released       |
+| [[dcmp][dcmp]]        | released       |
+| [[dcp][dcp]]         | released       |
+| [[dcp1][dcp1]]        | legacy         |
+| [[ddup][ddup]]        | released       |
+| [[dfilemaker][dfilemaker]]  | released       |
+| [[dfilemaker1][dfilemaker1]] | legacy         |
+| [[dgrep][dgrep]]       | experimental   |
+| [[dparallel][dparallel]]   | experimental   |
+| [[dreln][dreln]]       | released       |
+| [[drm][drm]]         | released       |
+| [[dsh][dsh]]         | experimental   |
+| [[dstripe][dstripe]]     | released       |
+| [[dsync][dsync]]       | released       |
+| [[dtar][dtar]]        | experimental   |
+| [[dwalk][dwalk]]       | released       |
+
+*Terms:*
+- ~legacy~ tools not implemented on top of the common ~libmfu~.
+- ~experimental~ tools are under development and not expected to function.
+  USE THESE TOOLS AT YOUR OWN RISK.
+- ~released~ tools are considered production ready.
+  The mpiFileUtils version which first included the released tool is indicated.
+  Any issues should be reported.
