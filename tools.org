@@ -1,5 +1,3 @@
-* mpiFileUtils Tools
-
 This page captures the current state of each of the mpiFileUtils tools.
 Each tool links to its own page, which is intended to capture some of the history of its development.
 
