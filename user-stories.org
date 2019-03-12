@@ -1,0 +1,32 @@
+/This page should capture some of the use cases we have encountered./
+/Each use case may, or may-not, include specific details about the incident./
+
+** Data Migration (by User)
+
+This is one of the most common use cases.
+Many LC users have had to migrate from one file system to another.
+~dcp~ is the common go-to option and has had much success.
+Other tools are not typically used.
+
+** Data Migration (by System Administrator)
+
+The /great sierra migration/ by @gonsie was an example of this use case.
+Data migration by done by a system administrator (acting as individual users).
+The general process was:
+
+1. Use ~dwalk~ to determine the amount of data to move.
+2. Use ~dcp~ to perform copy, with resources allocated depending on ~dwalk~ results.
+3. Use ~dcmp~ to confirm success and find any new data at source.
+4. Use ~dsync~ for any users with differences.
+
+*** Outcomes
+
+1. The ~dsync~ tool deleted new data in the destination directory.
+   This data was lost.
+   As of v0.9, ~dsync~ no longer defaults to deleting data at the destination.
+
+** LC Auto-delete script
+
+LC parallel file systems operate with a quota policy: a user may only use a limited amount of space within the file system.
+To help users manage their data, a special directory ~0_LC_AutoDelete~ is placed in each user's directory.
+Data moved to this location is automatically cleaned up via a script running ~drm~.
