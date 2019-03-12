@@ -1,5 +1,5 @@
-# [Home](Home)
-# [Tools](tools/index)
+## [Home](Home)
+## [Tools](tools)
 
 - [dbcast](dbcast)
 - [dbz2](dbz2)
@@ -19,3 +19,5 @@
 - [dsync](dsync)
 - [dtar](dtar)
 - [dwalk](dwalk)
+
+## [User Stories][user-stories]
