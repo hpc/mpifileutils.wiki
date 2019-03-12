@@ -8,7 +8,11 @@ Documentation for users, such as man pages, libmfu API documentation, and tool u
 - [[https://mpifileutils.readthedocs.io][readTheDocs]]
 - [[https://github.com/hpc/mpifileutils][GitHub Repository]]
 
-** Developer Documentation 
+** Developer Documentation
+
+[[tools][Tools status page]]
+
+[[user-stories][User stories page]]
 
 *** Current practices:
 - ~PRACTICES.md~ /documentation coming soon/
