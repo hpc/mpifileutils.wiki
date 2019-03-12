@@ -20,4 +20,4 @@
 - [dtar](dtar)
 - [dwalk](dwalk)
 
-## [User Stories][user-stories]
+## [User Stories](user-stories)
