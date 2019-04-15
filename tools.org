@@ -8,10 +8,10 @@ Each tool links to its own page, which is intended to capture some of the histor
 | [[dchmod][dchmod]]      | released       |
 | [[dcmp][dcmp]]        | released       |
 | [[dcp][dcp]]         | released       |
-| [[dcp1][dcp1]]        | legacy         |
+| [[dcp][dcp1]]        | legacy         |
 | [[ddup][ddup]]        | released       |
 | [[dfilemaker][dfilemaker]]  | released       |
-| [[dfilemaker1][dfilemaker1]] | legacy         |
+| [[dfilemaker][dfilemaker1]] | legacy         |
 | [[dgrep][dgrep]]       | experimental   |
 | [[dparallel][dparallel]]   | experimental   |
 | [[dreln][dreln]]       | released       |
