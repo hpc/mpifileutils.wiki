@@ -37,3 +37,9 @@ New Tools:
 - dfind: filters file list based on different criteria
 - dreln: update symlinks whose targets use absolute paths, useful after dsync
 #+END_QUOTE
+
+** Moving a Tool out of Experimental
+
+1. Update the [[https://github.com/hpc/mpifileutils/blob/master/src/CMakeLists.txt][src/CMakeLists.txt file]]
+2. Update the [[https://github.com/hpc/mpifileutils/blob/master/doc/rst/tools.rst][user tools listing]]
+3. Update the [[tools][developers tools listing]]
