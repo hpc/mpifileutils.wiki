@@ -8,6 +8,10 @@ Many LC users have had to migrate from one file system to another.
 ~dcp~ is the common go-to option and has had much success.
 Other tools are not typically used.
 
+** Display Disk Usage, similar to `du`
+
+See the usage of `dsh` as described in [[https://github.com/hpc/mpifileutils/issues/249][hpc/mpifileutils#249]].
+
 ** Data Migration (by System Administrator)
 
 The /great sierra migration/ by @gonsie was an example of this use case.
