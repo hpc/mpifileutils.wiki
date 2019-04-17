@@ -41,5 +41,7 @@ New Tools:
 ** Moving a Tool out of Experimental
 
 1. Update the [[https://github.com/hpc/mpifileutils/blob/master/src/CMakeLists.txt][src/CMakeLists.txt file]]
-2. Update the [[https://github.com/hpc/mpifileutils/blob/master/doc/rst/tools.rst][user tools listing]]
+2. Update various documentation references:
+   - Don't build the [[https://github.com/hpc/mpifileutils/blob/master/doc/rst/conf.py][man page]]
+   - Move the mention in the [[https://github.com/hpc/mpifileutils/blob/master/doc/rst/tools.rst][user tools listing]]
 3. Update the [[tools][developers tools listing]]
