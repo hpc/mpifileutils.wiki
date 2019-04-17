@@ -15,10 +15,10 @@ Documentation for users, such as man pages, libmfu API documentation, and tool u
 [[user-stories][User stories page]]
 
 *** Current practices:
-- ~PRACTICES.md~ /documentation coming soon/
+- [[Release-Process][Release process]]
 - [[Development-Process][Development process]]
 - [[https://github.com/hpc/mpifileutils/blob/master/.github/CONTRIBUTING.md][CONTRIBUTING.md]]
-- [[Release-Process][Release process]]
+- ~PRACTICES.md~ /documentation coming soon/
 
 *** Related Resources:
 - Originally libmfu was called [[Bayer][Bayer]]

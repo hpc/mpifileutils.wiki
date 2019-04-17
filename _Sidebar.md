@@ -1,4 +1,8 @@
 ## [Home](Home)
+
+### [User Stories](user-stories)
+### [Release Process](Release-Process)
+
 ## [Tools](tools)
 
 - [dbcast](dbcast)
@@ -17,5 +21,3 @@
 - [dsync](dsync)
 - [dtar](dtar)
 - [dwalk](dwalk)
-
-## [User Stories](user-stories)
