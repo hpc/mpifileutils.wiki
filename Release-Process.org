@@ -12,7 +12,9 @@ There are a number of steps to creating a new release. Including updating the do
    Details on writing release notes can be found below.
 4. Update the [[https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/mpifileutils/package.py][spack package]]
 5. Push the new version to TCE (both tce3 and tce-coral)
-6. Update the default version on [[https://readthedocs.org/projects/mpifileutils/][readthedocs]].
+6. Update the default version on [[https://readthedocs.org/projects/mpifileutils/][readthedocs]]:
+   - Once in the mpifileutils project, go to "Versions" and edit an inactive version. Check "active" and save.
+   - Then go to "Admin", select "Versions" from the sidebar, and select the new release version from the pull-down. Hit "Save" at the bottom.
 
 ** Release Notes Format
 
