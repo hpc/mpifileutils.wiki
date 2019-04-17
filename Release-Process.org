@@ -47,4 +47,5 @@ New Tools:
    - Don't reference the man page in [[https://github.com/hpc/mpifileutls/blob/master/doc/rst/index.rst][doc/rst/index.rst]]
    - Move the mention in the tools index [[https://github.com/hpc/mpifileutils/blob/master/doc/rst/tools.rst][doc/rst/tools.rst]]
    - *Remove* any generated man pages sitting in [[https://github.com/hpc/mpifileutils/blob/master/man][man/]]
+   - *Update* the man page installation in [[https://github.com/hpc/mpifileutils/blob/master/man/CMakeLists.txt][man/CMakeLists.txt]]
 3. Update the [[tools][developers tools listing]]
