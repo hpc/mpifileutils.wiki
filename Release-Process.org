@@ -5,7 +5,7 @@ There are a number of steps to creating a new release. Including updating the do
 1. Verify the experimental status of all tools.
    Any tool which should be moved out of experimental status can follow the guidance for [[https://github.com/hpc/mpifileutils/wiki/Release-Process#moving-a-tool-out-of-experimental][moving a tool out of experimental]] (below).
 2. Update the in-source documentation
-   1. The version number must be updated in ~doc/src/conf.py~ and ~mpifileutils.spec~.
+   1. The version number must be updated in ~doc/rst/conf.py~ and ~mpifileutils.spec~.
    2. The man pages must be regenerated, moved to ~man/~, and committed back to the repo.
 3. Tag the [[https://github.com/hpc/mpifileutils/releases][release on GitHub]].
    Details on writing release notes can be found below.
