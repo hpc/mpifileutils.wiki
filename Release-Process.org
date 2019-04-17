@@ -43,5 +43,6 @@ New Tools:
 1. Update the [[https://github.com/hpc/mpifileutils/blob/master/src/CMakeLists.txt][src/CMakeLists.txt file]]
 2. Update various documentation references:
    - Don't build the man page in [[https://github.com/hpc/mpifileutils/blob/master/doc/rst/conf.py][doc/rst/conf.py]]
+   - Don't reference the man page in [[https://github.com/hpc/mpifileutls/blob/master/doc/rst/index.rst][doc/rst/index.rst]]
    - Move the mention in the tools index [[https://github.com/hpc/mpifileutils/blob/master/doc/rst/tools.rst][doc/rst/tools.rst]]
 3. Update the [[tools][developers tools listing]]
