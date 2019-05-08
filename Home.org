@@ -16,7 +16,7 @@ Documentation for users, such as man pages, libmfu API documentation, and tool u
 
 *** Current practices:
 - [[Release-Process][Release process]]
-- [[Development-Process][Development process]]
+- [[Development-Workflow][Development workflow]]
 - [[https://github.com/hpc/mpifileutils/blob/master/.github/CONTRIBUTING.md][CONTRIBUTING.md]]
 - ~PRACTICES.md~ /documentation coming soon/
 
