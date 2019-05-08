@@ -12,6 +12,7 @@
 - [dcp](dcp)
 - [ddup](ddup)
 - [dfilemaker](dfilemaker)
+- [dfind](dfind)
 - [dgrep](dgrep)
 - [dparallel](dparallel)
 - [dreln](dreln)
