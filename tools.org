@@ -12,6 +12,7 @@ Each tool links to its own page, which is intended to capture some of the histor
 | [[ddup][ddup]]        | released       |
 | [[dfilemaker][dfilemaker]]  | experimental       |
 | [[dfilemaker][dfilemaker1]] | legacy         |
+| [[dfind][dfind]] | released |
 | [[dgrep][dgrep]]       | experimental   |
 | [[dparallel][dparallel]]   | experimental   |
 | [[dreln][dreln]]       | released       |
