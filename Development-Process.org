@@ -1,7 +1,0 @@
-The current mpiFileUtils team is co-located at LLNL.
-They are practicing a SCRUM-like development method.
-
-Their main priority is in responding to user issues.
-
-Requests for information can be sent to the [[mailto:mpifileutils@llnl.gov][mpifileutils@llnl.gov]] email list.
-Issues can be filed on the [[https://github.com/hpc/mpifileutils/issues][GitHub Issue Tracker]].

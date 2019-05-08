@@ -1,0 +1,4 @@
+The mpifileutils project is currently looking for developers and maintainers.
+Requests for information can be sent to the [[mailto:mpifileutils@llnl.gov][mpifileutils@llnl.gov]] email list.
+
+Users issues and requests for support can be filed on the [[https://github.com/hpc/mpifileutils/issues][GitHub Issue Tracker]].
