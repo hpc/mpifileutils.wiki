@@ -1,7 +1,7 @@
 /distributed bzip2/
 
 [[https://en.wikipedia.org/wiki/Bzip2][bzip2]] is a file compression algorithm which has been adapted for the distributed functionality.
-~dbz2~ was originally developed by [Ahana Roy Choudhury](https://github.com/ahanagemini) in 2017, updated by Adam Moody in early 2019, and released as part of v0.9.1.
+~dbz2~ was originally developed by [[Ahana Roy Choudhury][https://github.com/ahanagemini]] in 2017, updated by Adam Moody in early 2019, and released as part of v0.9.1.
 
 ** Functionality
 
