@@ -1,5 +1,6 @@
 /This page should capture some of the use cases we have encountered./
 /Each use case may, or may-not, include specific details about the incident./
+/If you need help or would like to suggest a use case, please create [[https://github.com/hpc/mpifileutils/issues][an issue]]./
 
 ** Data Migration (by User)
 
@@ -31,6 +32,10 @@ There are two common workflows: one based on ~dcp~ and one based on ~dsync~.
 ** Display Disk Usage, similar to ~du~
 
 See the usage of ~dsh~ as described in [[https://github.com/hpc/mpifileutils/issues/249][hpc/mpifileutils#249]].
+
+** Sorting files and figuring out what files exist
+
+See ~dwalk --sort~ option.
 
 ** Data Migration (by System Administrator)
 
