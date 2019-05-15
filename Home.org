@@ -10,15 +10,21 @@ Documentation for users, such as man pages, libmfu API documentation, and tool u
 
 ** Developer Documentation
 
-[[tools][Tools status page]]
+The current development team at LLNL consists of:
+- [[https://github.com/adammoody][@adammoody]]
+- [[https://github.com/gonsie][@gonsie]]
+- [[https://github.com/levatin1][@levatin1]]
 
-[[user-stories][User stories page]]
+We are currently looking for developers and maintainers.
+
+*** Tool Documentation
+- [[tools][Tools status page]]
+- [[user-stories][User stories page]]
 
 *** Current practices:
 - [[Release-Process][Release process]]
 - [[Development-Workflow][Development workflow]]
 - [[https://github.com/hpc/mpifileutils/blob/master/.github/CONTRIBUTING.md][CONTRIBUTING.md]]
-- ~PRACTICES.md~ /documentation coming soon/
 
 *** Related Resources:
 - Originally libmfu was called [[Bayer][Bayer]]
