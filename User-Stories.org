@@ -6,21 +6,10 @@
 
 This is one of the most common use cases.
 Many LC users have had to migrate from one file system to another.
-There are two common workflows: one based on ~dcp~ and one based on ~dsync~.
+While ~dsync~ is the recommended tool, ~dcp~ can also be used.
+With either tool, the use of ~dcmp~ is recommended to ensure the data has been successfully copied.
 
-*** ~dcp~ Data Migration
-
-1. Use ~dwalk~ on the source location to get an estimate of how many items and how much data must be migrated.
-   To avoid having to do another walk when using the next tool, cache the file hierarchy using the ~--output FILE~ flag.
-2. Use ~dcp -p~ to copy the files from the source location to the destination.
-   The ~-p~, or ~--preserve~, option will ensure that the files at the destination have the same permissions, group, timestamps, and extended attributes.
-   Use multiple nodes with many MPI ranks per node; scaling up to 4 nodes is typically beneficial.
-   Use the ~--input FILE~ to read the cached file hierarchy data from step 1.
-3. Ensure all data was successfully copied with ~dcmp~.
-   Use the ~--lite~ option to use a light-weight comparison based on file size and last modified time.
-   Without this option, ~dcmp~ does a byte-to-byte comparison between each file in the source and destination.
-
-*** ~dsync~ Data Migration
+*** ~dsync~ For Data Movement
 
 ~dsync~ can be very effective for data migration and there are a few options that users should make note of:
 - The ~--batch-files N~ option can be group sets of N files during the migration.
@@ -28,6 +17,23 @@ There are two common workflows: one based on ~dcp~ and one based on ~dsync~.
 - The ~--contents~ option can be used to perform a byte-by-byte comparison between files in the source and destination.
   If option is /not/ used, the comparison is done based on file size and last modified time.
 - The ~--delete~ option can be to delete files in the destination that do not appear in the source location.
+
+*** ~dcp~ For Data Movement
+
+Before starting the copy, users should run ~dwalk~ on the source location to get an estimate of how many items and how much data must be migrated.
+To avoid having to do another walk when using the next tool, cache the file hierarchy using the ~--output FILE~ flag.
+
+Use ~dcp -p~ to copy the files from the source location to the destination. As with all the tools, be sure to use multiple nodes with many MPI ranks per node; scaling up to 4 nodes is typically beneficial.
+
+~dcp~ flags:
+- The ~-p~, or ~--preserve~, option will ensure that the files at the destination have the same permissions, group, timestamps, and extended attributes.
+- Use the ~--input FILE~ to read the cached file hierarchy data from step 1.
+
+*** ~dcmp~ For Verification
+
+Ensure all data was successfully copied with ~dcmp~.
+Use the ~--lite~ option to use a light-weight comparison based on file size and last modified time.
+Without this option, ~dcmp~ does a byte-to-byte comparison between each file in the source and destination.
 
 ** Display Disk Usage, similar to ~du~
 
