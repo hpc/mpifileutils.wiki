@@ -24,7 +24,7 @@ We are currently looking for developers and maintainers.
 *** Current practices:
 - [[Release-Process][Release process]]
 - [[Development-Workflow][Development workflow]]
-- [[https://github.com/hpc/mpifileutils/blob/master/.github/CONTRIBUTING.md][CONTRIBUTING.md]]
+- [[https://github.com/hpc/mpifileutils/blob/master/CONTRIBUTING.md][CONTRIBUTING.md]]
 
 *** Related Resources:
 - Originally libmfu was called [[Bayer][Bayer]]
