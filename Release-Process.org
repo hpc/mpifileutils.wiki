@@ -8,10 +8,10 @@ There are a number of steps to creating a new release. Including updating the do
    1. The version number must be updated in ~doc/rst/conf.py~ and ~mpifileutils.spec~.
    2. The man pages must be regenerated, moved to ~man/~, and committed back to the repo.
       Guidelines can be found in the [[https://github.com/hpc/mpifileutils/blob/master/doc/][doc/README.md]] file.
-3. Tag the [[https://github.com/hpc/mpifileutils/releases][release on GitHub]].
+3. Update ~dist/builddist~ to account for new version and corresponding versions of dependencies.  Note that there is a chicken-and-egg problem in that, ideally, this should refer to the git tag of the new release, which doesn't exist yet.  One can build using the latest development branch and then substitute the intended version tag after testing the build.
+4. Tag the [[https://github.com/hpc/mpifileutils/releases][release on GitHub]].
    Details on writing release notes can be found below.
-4. Update the [[https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/mpifileutils/package.py][spack package]]
-5. Push the new version to TCE (both tce3 and tce-coral)
+5. Update the [[https://github.com/spack/spack/blob/develop/var/spack/repos/builtin/packages/mpifileutils/package.py][spack package]]
 6. Update the default version on [[https://readthedocs.org/projects/mpifileutils/][readthedocs]]:
    - Once in the mpifileutils project, go to "Versions" and edit an inactive version. Check "active" and save.
    - Then go to "Admin", select "Versions" from the sidebar, and select the new release version from the pull-down. Hit "Save" at the bottom.
