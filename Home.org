@@ -11,9 +11,9 @@ Documentation for users, such as man pages, libmfu API documentation, and tool u
 ** Developer Documentation
 
 The current development team at LLNL consists of:
-- [[https://github.com/adammoody][@adammoody]]
+- [[https://github.com/carbonneau1][@carbonneau1]]
+- [[https://github.com/ofaaland][@ofaaland]]
 - [[https://github.com/gonsie][@gonsie]]
-- [[https://github.com/levatin1][@levatin1]]
 
 We are currently looking for developers and maintainers.
 
