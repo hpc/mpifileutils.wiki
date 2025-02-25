@@ -10,8 +10,8 @@ Each tool links to its own page, which is intended to capture some of the histor
 | [[dcp][dcp]]         | released       |
 | [[dcp][dcp1]]        | legacy         |
 | [[ddup][ddup]]        | released       |
-| [[dfilemaker][dfilemaker]]  | experimental       |
-| [[dfilemaker][dfilemaker1]] | legacy         |
+| [[dfilemaker][dfilemaker]]  | released       |
+| [[dfilemaker][dfilemaker1]] | removed     |
 | [[dfind][dfind]] | released |
 | [[dgrep][dgrep]]       | experimental   |
 | [[dparallel][dparallel]]   | experimental   |
